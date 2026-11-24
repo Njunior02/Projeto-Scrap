@@ -59,7 +59,7 @@ header{
     height:75px;
     width:auto;
 
-    background:white;
+    background:rgba(255, 255, 255, 0);
     padding:8px;
     border-radius:10px;
 }
