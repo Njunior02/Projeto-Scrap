@@ -1,488 +1,353 @@
-/* ==================================================
-   CENTRAL DA QUALIDADE - LEAR CORPORATION
-   Author: Nilton Neves
-   ================================================== */
-
-/* ==========================
-   RESET
-========================== */
-
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-html{
-    scroll-behavior:smooth;
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,sans-serif;
 }
 
 body{
-    font-family:"Segoe UI", Arial, sans-serif;
-    background:#f5f7fa;
-    color:#333;
-    min-height:100vh;
+background:#f4f6f9;
+color:#1f2937;
 }
 
-/* ==========================
-   TOP BAR
-========================== */
-
-.top-bar{
-    background:#00A3E0;
-    color:white;
-    text-align:center;
-    padding:8px;
-    font-size:14px;
-    font-weight:600;
-    letter-spacing:0.5px;
+section{
+    max-width:1200px;
+    margin:auto;
 }
-
-/* ==========================
-   HEADER
-========================== */
 
 header{
-    background:#003B7A;
+    background:linear-gradient(
+        135deg,
+        #003b80,
+        #0055b7
+    );
+
     color:white;
+
+    padding:25px 40px;
 
     display:flex;
     align-items:center;
+
     gap:25px;
 
-    padding:20px 40px;
-
-    box-shadow:0 3px 8px rgba(0,0,0,.15);
+    box-shadow:0 4px 15px rgba(0,0,0,.15);
 }
 
 .logo-area img{
-    height:75px;
-    width:auto;
-
-    background:rgba(255, 255, 255, 0);
-    padding:8px;
-    border-radius:10px;
+height:60px;
 }
 
-.titulo-area{
-    flex:1;
+header h1{
+font-size:2rem;
 }
 
-.titulo-area h1{
-    font-size:2rem;
-    font-weight:600;
-    margin-bottom:5px;
+.hero{
+background:white;
+padding:60px 40px;
+text-align:center;
 }
 
-.titulo-area p{
-    font-size:1rem;
-    opacity:.9;
+.hero h2{
+font-size:2.5rem;
+color:#003b80;
+margin-bottom:15px;
 }
 
-/* ==========================
-   CONTAINER PRINCIPAL
-========================== */
+.hero p{
+font-size:1.2rem;
+max-width:800px;
+margin:auto;
+}
 
-.container{
-    width:90%;
-    max-width:1200px;
+.stats{
 
-    margin:40px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+padding:50px;
+}
+
+.impact-card{
+background:white;
+padding:25px;
+border-radius:12px;
+
+text-align:center;
+
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+transition:.3s;
+}
+
+.impact-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+}
+
+.impact-card span{
+font-size:3rem;
+}
+
+.warning{
+
+max-width:1200px;
+
+margin:20px auto;
+
+background:#fff8e5;
+
+padding:30px;
+
+border-left:6px solid #f3b300;
+
+border-radius:8px;
+}
+
+.warning h2{
+margin-bottom:15px;
+}
+
+.cards{
+
+padding:50px;
+}
+
+.cards h2{
+text-align:center;
+margin-bottom:30px;
+color:#003b80;
+}
+
+.grid{
 
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
 
-    gap:25px;
+    grid-template-columns:repeat(3, 1fr);
+
+    gap:20px;
+
+    max-width:1200px;
+
+    margin:0 auto;
 }
 
-/* ==========================
-   CARDS
-========================== */
-
 .card{
+
     background:white;
 
     padding:25px;
 
     border-radius:12px;
 
-    border-left:5px solid #0070C0;
+    border-top:5px solid #003b80;
 
-    text-decoration:none;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
 
-    color:inherit;
+    min-height:120px;
 
-    box-shadow:0 4px 12px rgba(0,0,0,.08);
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
 
     transition:.3s;
 }
 
 .card:hover{
-
-    transform:translateY(-5px);
-
-    box-shadow:0 10px 20px rgba(0,0,0,.12);
-
-    border-left-color:#00A3E0;
+transform:translateY(-6px);
 }
 
-.card .icone{
+.flow{
 
-    font-size:40px;
+padding:50px;
 
-    margin-bottom:15px;
+text-align:center;
 }
 
-.card h2{
+.process{
 
-    color:#003B7A;
+display:flex;
 
-    margin-bottom:10px;
+flex-wrap:wrap;
 
-    font-size:1.25rem;
+justify-content:center;
+
+gap:20px;
+
+font-size:1.2rem;
+
+font-weight:bold;
 }
 
-.card p{
+/* Mascote Q-Lear */
 
-    color:#666;
+.mascot-container{
+    position:fixed;
 
-    line-height:1.6;
+    right:20px;
+    bottom:20px;
+
+    display:flex;
+    align-items:center;
+    gap: -20px;
+
+    z-index:1000;
+
+    max-width:90vw;
 }
 
-/* ==========================
-   PÁGINAS INTERNAS
-========================== */
+.mascot{
 
-.conteudo{
-
-    width:90%;
-    max-width:1100px;
-
-    margin:auto;
-
-    padding:40px 0;
-}
-
-.conteudo h1{
-
-    color:#003B7A;
-
-    margin-bottom:20px;
-
-    border-bottom:3px solid #0070C0;
-
-    padding-bottom:10px;
-}
-
-.conteudo h2{
-
-    color:#003B7A;
-
-    margin-top:30px;
-    margin-bottom:15px;
-}
-
-.conteudo p{
-
-    line-height:1.8;
-
-    margin-bottom:15px;
-}
-
-.conteudo ul{
-
-    margin-left:25px;
-    margin-bottom:20px;
-}
-
-.conteudo li{
-
-    margin-bottom:10px;
-
-    line-height:1.6;
-}
-
-/* ==========================
-   CAIXAS DE INFORMAÇÃO
-========================== */
-
-.info-box{
-
-    background:#e8f4fd;
-
-    border-left:5px solid #0070C0;
-
-    padding:15px;
-
-    margin:20px 0;
-
-    border-radius:6px;
-}
-
-.alerta{
-
-    background:#fff8e1;
-
-    border-left:5px solid #fbbc05;
-
-    padding:15px;
-
-    margin:20px 0;
-
-    border-radius:6px;
-}
-
-.sucesso{
-
-    background:#e8f5e9;
-
-    border-left:5px solid #34a853;
-
-    padding:15px;
-
-    margin:20px 0;
-
-    border-radius:6px;
-}
-
-.erro{
-
-    background:#fdecea;
-
-    border-left:5px solid #ea4335;
-
-    padding:15px;
-
-    margin:20px 0;
-
-    border-radius:6px;
-}
-
-/* ==========================
-   BOTÕES
-========================== */
-
-.btn{
-
-    display:inline-block;
-
-    background:#0070C0;
-
-    color:white;
-
-    text-decoration:none;
-
-    padding:12px 24px;
-
-    border-radius:6px;
-
-    font-weight:600;
-
-    transition:.2s;
-}
-
-.btn:hover{
-
-    background:#005EA6;
-}
-
-.btn-voltar{
-
-    display:inline-block;
-
-    margin-top:30px;
-
-    color:#003B7A;
-
-    text-decoration:none;
-
-    font-weight:600;
-}
-
-.btn-voltar:hover{
-
-    text-decoration:underline;
-}
-
-/* ==========================
-   TABELAS
-========================== */
-
-table{
-
-    width:100%;
-
-    border-collapse:collapse;
-
-    background:white;
-
-    margin-top:20px;
-
-    box-shadow:0 3px 10px rgba(0,0,0,.05);
-}
-
-th{
-
-    background:#003B7A;
-
-    color:white;
-
-    padding:12px;
-
-    text-align:left;
-}
-
-td{
-
-    padding:12px;
-
-    border:1px solid #dce1e7;
-}
-
-tr:nth-child(even){
-
-    background:#f8f9fb;
-}
-
-/* ==========================
-   FORMULÁRIOS
-========================== */
-
-input,
-select,
-textarea{
-
-    width:100%;
-
-    padding:12px;
-
-    margin-top:5px;
-    margin-bottom:15px;
-
-    border:1px solid #d0d7de;
-
-    border-radius:6px;
-
-    font-size:15px;
-}
-
-input:focus,
-select:focus,
-textarea:focus{
-
-    outline:none;
-
-    border-color:#0070C0;
-
-    box-shadow:0 0 0 3px rgba(0,112,192,.15);
-}
-
-/* ==========================
-   IMAGENS
-========================== */
-
-img{
-
-    max-width:100%;
+    width:clamp(90px, 12vw, 180px);
 
     height:auto;
 
-    border-radius:8px;
+    display:block;
+
+    filter:drop-shadow(0 10px 20px rgba(0,0,0,.20));
+
+    animation:float 4s ease-in-out infinite;
 }
 
-/* ==========================
-   IFRAME
-========================== */
-
-iframe{
-
-    width:100%;
-
-    min-height:700px;
-
-    border:none;
-
-    border-radius:10px;
+.speech-bubble{
 
     background:white;
-}
 
-/* ==========================
-   BADGES
-========================== */
+    width:clamp(180px, 22vw, 300px);
 
-.badge{
+    padding:15px;
 
-    display:inline-block;
+    border-radius:16px;
 
-    background:#0070C0;
+    border-left:5px solid #0066cc;
 
-    color:white;
+    box-shadow:0 6px 18px rgba(0,0,0,.15);
 
-    padding:5px 10px;
-
-    border-radius:50px;
-
-    font-size:12px;
+    margin-right:-50px;
 
     font-weight:600;
+
+    line-height:1.5;
+
+    font-size:clamp(0.8rem, 1vw, 1rem);
+
+    position:relative;
+    
+    transition:opacity 0.3s ease;
 }
 
-/* ==========================
-   RODAPÉ
-========================== */
+[data-qlear]{
+    cursor:pointer;
+}
+.speech-bubble::after{
 
-footer{
+    content:"";
 
-    background:#003B7A;
+    position:absolute;
 
-    color:white;
+    right:-12px;
+    bottom:25px;
 
-    text-align:center;
+    border-style:solid;
 
-    padding:25px;
+    border-width:12px 0 12px 12px;
 
-    margin-top:50px;
+    border-color:transparent transparent transparent white;
 }
 
-footer p{
+@keyframes float{
 
-    margin:5px 0;
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
 }
 
-/* ==========================
-   RESPONSIVO
-========================== */
+@media (max-width:768px){
 
-@media(max-width:768px){
+    .grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+
 
     header{
-
         flex-direction:column;
-
         text-align:center;
-
         padding:20px;
     }
 
-    .logo-area img{
-
-        height:60px;
+    .hero{
+        padding:40px 20px;
     }
 
-    .titulo-area h1{
-
-        font-size:1.6rem;
+    .hero h2{
+        font-size:1.8rem;
     }
 
-    .container{
-
-        grid-template-columns:1fr;
+    .cards,
+    .stats,
+    .flow{
+        padding:25px;
     }
 
-    .conteudo{
+    .mascot-container{
 
-        width:95%;
+        right:10px;
+        bottom:10px;
+
+        flex-direction:column-reverse;
+
+        align-items:flex-end;
     }
 
+    .speech-bubble{
+
+        width:200px;
+
+        margin-right:0;
+
+        margin-bottom:10px;
+    }
+
+    .speech-bubble::after{
+
+        right:20px;
+        bottom:-10px;
+
+        border-width:10px 10px 0 10px;
+
+        border-color:white transparent transparent transparent;
+    }
+
+}
+
+.process div{
+
+    background:white;
+
+    padding:15px 20px;
+
+    border-radius:10px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
 }

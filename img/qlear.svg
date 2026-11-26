@@ -1,0 +1,132 @@
+<svg width="450" height="500" viewBox="0 0 450 500" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Sombra -->
+  <ellipse cx="225" cy="465" rx="90" ry="20" fill="#d6d6d6"/>
+
+  <!-- Cabeça -->
+  <circle cx="225" cy="190" r="70" fill="#f8d9b6"/>
+
+  <!-- Olhos -->
+  <circle cx="198" cy="180" r="10" fill="#1f2937"/>
+  <circle cx="252" cy="180" r="10" fill="#1f2937"/>
+
+  <circle cx="201" cy="177" r="3" fill="white"/>
+  <circle cx="255" cy="177" r="3" fill="white"/>
+
+  <!-- Sorriso -->
+  <path d="M195 215 Q225 240 255 215"
+        fill="none"
+        stroke="#1f2937"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <!-- Corpo -->
+  <rect x="175"
+        y="260"
+        width="100"
+        height="120"
+        rx="15"
+        fill="#003b80"/>
+
+  <!-- Colete -->
+  <rect x="185"
+        y="265"
+        width="80"
+        height="115"
+        rx="10"
+        fill="#2270d4"/>
+
+  <!-- Faixas refletivas -->
+  <line x1="210" y1="265"
+        x2="210" y2="380"
+        stroke="#c0c0c0"
+        stroke-width="10"/>
+
+  <line x1="240" y1="265"
+        x2="240" y2="380"
+        stroke="#c0c0c0"
+        stroke-width="10"/>
+
+  <line x1="185" y1="300"
+        x2="265" y2="300"
+        stroke="#c0c0c0"
+        stroke-width="8"/>
+
+  <line x1="185" y1="335"
+        x2="265" y2="335"
+        stroke="#c0c0c0"
+        stroke-width="8"/>
+
+  <!-- Braço esquerdo -->
+  <line x1="175" y1="290"
+        x2="105" y2="250"
+        stroke="#f8d9b6"
+        stroke-width="20"
+        stroke-linecap="round"/>
+
+  <!-- Braçadeira Q -->
+  <circle cx="138"
+          cy="268"
+          r="16"
+          fill="#004a99"
+          stroke="#ffffff"
+          stroke-width="3"/>
+
+  <text x="138"
+        y="274"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="18"
+        font-weight="bold"
+        fill="#ffffff">Q</text>
+
+  <!-- Mão esquerda -->
+  <circle cx="92"
+          cy="240"
+          r="12"
+          fill="#f8d9b6"/>
+
+  <!-- Braço direito -->
+  <line x1="275" y1="290"
+        x2="335" y2="250"
+        stroke="#f8d9b6"
+        stroke-width="20"
+        stroke-linecap="round"/>
+
+  <!-- Mão direita -->
+  <circle cx="345"
+          cy="245"
+          r="12"
+          fill="#f8d9b6"/>
+
+  <!-- Pernas -->
+  <line x1="205"
+        y1="380"
+        x2="190"
+        y2="440"
+        stroke="#1f2937"
+        stroke-width="14"
+        stroke-linecap="round"/>
+
+  <line x1="245"
+        y1="380"
+        x2="260"
+        y2="440"
+        stroke="#1f2937"
+        stroke-width="14"
+        stroke-linecap="round"/>
+
+  <!-- Pés -->
+  <ellipse cx="185"
+           cy="445"
+           rx="18"
+           ry="8"
+           fill="#1f2937"/>
+
+  <ellipse cx="265"
+           cy="445"
+           rx="18"
+           ry="8"
+           fill="#1f2937"/>
+
+</svg>
